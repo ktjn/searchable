@@ -92,12 +92,7 @@ export interface DocStoreEntry {
 }
 
 export type JsonValue =
-  | null
-  | boolean
-  | number
-  | string
-  | JsonValue[]
-  | { [key: string]: JsonValue };
+  null | boolean | number | string | JsonValue[] | { [key: string]: JsonValue };
 
 export type DocStoreShard = Record<string, DocStoreEntry>;
 
